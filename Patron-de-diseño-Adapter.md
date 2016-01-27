@@ -9,6 +9,8 @@ Se aplica cuando:
 * Se desea usar una clase existente, y su interfaz no se iguala con la necesitada.
 * Cuando se desea crear una clase reusable que coopera con clases no relacionadas, es decir, las clases no tienen necesariamente interfaces compatibles.
 
+![](http://s22.postimg.org/u0lo5ztht/Patron_Adpater.jpg)
+
 Sus componentes son:
 * Target: define la interfaz específica del dominio que Client usa.
 * Client: colabora con la conformación de objetos para la interfaz Target.
