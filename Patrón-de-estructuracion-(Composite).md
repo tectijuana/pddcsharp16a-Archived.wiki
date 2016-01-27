@@ -1,4 +1,4 @@
-***** # Patrón Composite****
+ # Patrón Composite
 
 Descripción
 
