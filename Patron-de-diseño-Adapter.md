@@ -18,16 +18,6 @@ Sus componentes son:
 * Adapter: adapta la interfaz de Adaptee a la interfaz Target
 
 `
-class Program
-    {
-        //Interfaz Documento
-        public interface Documento
-        {
-            string contenido { set; }
-            void dibuja();
-            void imprime();
-        }
-
         //La clase DocumentoHtml es el ejemplo de clase que implementa la interfaz Documento.
         public class DocumentoHtml : Documento
         {
