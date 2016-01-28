@@ -132,3 +132,5 @@ Sus componentes son:
             Console.ReadKey();
         }
 `
+
+[Patron Adapter](https://www.youtube.com/watch?v=4Z-OO56pKOE)
