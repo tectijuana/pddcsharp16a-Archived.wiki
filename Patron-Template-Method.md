@@ -1,1 +1,0 @@
-Wiki de el patron Template Method.
