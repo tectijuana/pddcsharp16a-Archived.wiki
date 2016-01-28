@@ -133,4 +133,4 @@ Sus componentes son:
         }
 `
 
-![](https://www.youtube.com/watch?v=4Z-OO56pKOE)
+[Video de Patron de Diseño](https://www.youtube.com/watch?v=4Z-OO56pKOE)
