@@ -133,4 +133,4 @@ Sus componentes son:
         }
 `
 
-[Patron Adapter](https://www.youtube.com/watch?v=4Z-OO56pKOE)
+https://www.youtube.com/watch?v=4Z-OO56pKOE
