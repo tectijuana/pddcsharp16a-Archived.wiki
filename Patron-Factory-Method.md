@@ -11,3 +11,5 @@ existen diversas variaciones en la implementación de este patrón, los dos prin
 
 
 *  Creador es una clase concreta y provee una implementación predeterminada para el método de creación que declara.
+
+![Diagrama de creacion de clases](C:\Users\Josimar\Pictures\Patrones/factory-method.jepg "titulo")
