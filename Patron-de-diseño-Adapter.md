@@ -17,13 +17,14 @@ Sus componentes son:
 * Adaptee: define una interfaz existente que necesita adaptarse
 * Adapter: adapta la interfaz de Adaptee a la interfaz Target
 
-`
-public interface Documento
+`public interface Documento
         {
             string contenido { set; }
             void dibuja();
             void imprime();
-        }
+        }`
+`
+
 
         //La clase DocumentoHtml es el ejemplo de clase que implementa la interfaz Documento.
         public class DocumentoHtml : Documento
