@@ -13,6 +13,7 @@ Patrón de Comportamiento.
 Proporcionar una forma coherente de acceder secuencialmente a los elementos de una colección, independientemente del tipo de colección subyacente.
 
 **Funcionalidad:**
+
 •Obtener una referencia al elemento actual de la colección.
 
 •Obtener una referencia al siguiente elemento de la colección (el situado a continuación del elemento actual).
@@ -27,6 +28,7 @@ Un objeto agregado, tal como una lista, debería proveer un modo de brindar acce
 El patrón Iterator permite llenar todas estas expectativas. La idea principal en este patrón es tomar la responsabilidad del acceso y recorrido de la lista y colocarla dentro del objeto iterator. La clase Iterator define una interfaz para el acceso de los elementos de la lista. Un objeto iterador es responsable de mantener la pista del elemento actual; esto es, sabe cuáles elementos ya han sido recorridos. 
 
 **Participantes:**
+
 Las entidades participantes en el diseño propuesto por el patrón iterador son:
 •Iterador (Iterator) define la interfaz para recorrer el agregado de elementos y acceder a ellos, de manera que el cliente no tenga que conocer los detalles y sea capaz de manejarlos de todos modos.
 
