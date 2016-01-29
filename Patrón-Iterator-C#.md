@@ -14,7 +14,7 @@ Proporcionar una forma coherente de acceder secuencialmente a los elementos de u
 
 **Funcionalidad:**
 
-•Obtener una referencia al elemento actual de la colección.
+     •Obtener una referencia al elemento actual de la colección.
 
 •Obtener una referencia al siguiente elemento de la colección (el situado a continuación del elemento actual).
 
