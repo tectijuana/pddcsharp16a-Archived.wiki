@@ -7,6 +7,8 @@ El patrón visitor es una forma de separar el algoritmo de la estructura de un o
 
 Es un patrón de comportamiento, que permite definir una operación sobre objetos de una jerarquía de clases sin modificar las clases sobre las que opera. Representa una operación que se realiza sobre los elementos que conforman la estructura de un objeto.
 
+Muy utilizado en compiladores, intérpretes y analizadores de código.
+
 ![](https://liberatucodigo.files.wordpress.com/2012/08/estructura.png)
 
 Donde:
@@ -16,4 +18,12 @@ Donde:
 *     Elemento (Element): Define una operación “Accept” que toma un visitante como argumento.
 *     Elemento Concreto (ConcreteElementA/B): Implementa la operación “Accept”.
 
+Es recomendable usar el patrón Visitor cuando:
+
+* Estructuras jerárquicas (arboles).
+* Muchas clases poco relacionadas entre sí.
+* Estructura de objetos con diferentes interfaces y posibilidad de ampliación.
+* Estructura con altas probabilidades de incluir de nuevos métodos.
+
 https://liberatucodigo.wordpress.com/2012/08/20/visitor-nunca-mas-if-else-switch/
+http://dmi.uib.es/~yuhua/APOO07-08/Presentation/visitor.pdf
