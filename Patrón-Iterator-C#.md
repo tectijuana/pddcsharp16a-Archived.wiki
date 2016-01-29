@@ -39,4 +39,6 @@ Las entidades participantes en el diseño propuesto por el patrón iterador son:
 
 •Agregado Concreto (ConcreteAggregate) implementa la estructura de datos y el método de fabricación de iteradores que crea un iterador específico para su estructura.
 
-           ![](https://upload.wikimedia.org/wikipedia/commons/c/ca/Iterator_design_pattern.png)
+![](https://upload.wikimedia.org/wikipedia/commons/c/ca/Iterator_design_pattern.png)
+
+**Diagrama UML:Patrón de diseño Iterador.**
