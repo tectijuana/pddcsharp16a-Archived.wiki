@@ -12,10 +12,13 @@ Patrón de Comportamiento.
 **Intención:**
 Proporcionar una forma coherente de acceder secuencialmente a los elementos de una colección, independientemente del tipo de colección subyacente.
 
-Funcionalidad:
+**Funcionalidad:**
 •Obtener una referencia al elemento actual de la colección.
+
 •Obtener una referencia al siguiente elemento de la colección (el situado a continuación del elemento actual).
+
 •Obtener información sobre si existen más elementos después del actual.
+
 •Reiniciar la colección para que el iterador apunte nuevamente al primer elemento de la colección.
 
 **Motivación:**
@@ -26,8 +29,11 @@ El patrón Iterator permite llenar todas estas expectativas. La idea principal e
 **Participantes:**
 Las entidades participantes en el diseño propuesto por el patrón iterador son:
 •Iterador (Iterator) define la interfaz para recorrer el agregado de elementos y acceder a ellos, de manera que el cliente no tenga que conocer los detalles y sea capaz de manejarlos de todos modos.
+
 •Iterador Concreto (ConcreteIterator) implementa la interfaz propuesta por el Iterador. Es el que se encarga de mantener la posición actual en el recorrido de la estructura.
+
 •Agregado (Aggregate) define la interfaz para el método de fabricación de iteradores.
+
 •Agregado Concreto (ConcreteAggregate) implementa la estructura de datos y el método de fabricación de iteradores que crea un iterador específico para su estructura.
 
 ![](https://upload.wikimedia.org/wikipedia/commons/c/ca/Iterator_design_pattern.png)
