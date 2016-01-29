@@ -13,44 +13,44 @@ continuación. Implementa la cadena de responsabilidad mediante la propiedad sig
 
 corresponden con las especificaciones presentadas en la figura 18.2.
 
-using System; 
+```using System; ```
 
-public abstract class ObjetoBasico 
+```public abstract class ObjetoBasico ```
 
-{ 
+```{ ```
 
- public ObjetoBasico siguiente { protected get; set; } 
+ ```public ObjetoBasico siguiente { protected get; set; } ```
 
- private string descripcionPorDefecto() 
+ ```private string descripcionPorDefecto() ```
 
- { 
+ ```{ ```
 
- return "descripción por defecto"; 
+ ```return "descripción por defecto"; ```
 
- } 
+ ```} ```
 
- protected abstract string descripcion { get; } 
+ ```protected abstract string descripcion { get; } ```
 
- public string devuelveDescripcion() 
+ ```public string devuelveDescripcion() ```
 
- { 
+ ```{ ```
 
- string resultado; 
+ ```string resultado; ```
 
- resultado = this.descripcion; 
+ ```resultado = this.descripcion; ```
 
- if (resultado != null) 
+ ```if (resultado != null) ```
 
- return resultado; 
+ ```return resultado; ```
 
- if (siguiente != null) 
+ ```if (siguiente != null) ```
 
- return siguiente.devuelveDescripcion(); 
+ ```return siguiente.devuelveDescripcion(); ```
 
- else 
+ ```else ```
 
- return this.descripcionPorDefecto(); 
+ ```return this.descripcionPorDefecto(); ```
 
- } 
+ ```} ```
 
-}
+```}```
