@@ -134,3 +134,5 @@ Sus componentes son:
 `
 
 [Video de Patron de Diseño](https://www.youtube.com/watch?v=4Z-OO56pKOE)
+
+El patrón Adapter nos abre el camino hacia el segundo grupo de patrones propuestos por el Gang of Four: los patrones estructurales. Si bien los patrones de creación definían la forma en la que los objetos son instanciados, los patrones estructurales se basan en la forma en la que un conjunto de clases se relacionan entre sí para proporcionar una funcionalidad compleja, proporcionando una estructura para conseguir lograr ese objetivo.
