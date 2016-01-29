@@ -18,6 +18,6 @@ Cuando se quiere dejar que las subclases que se implementan tengan un comportami
 
 ## Referencias
 
-Gamma, Erich, et al. "Design patterns: elements of." (2008).
+Johnson, Ralph, et al. "Design Patterns." Elements of Reusable Object-Oriented Software Addison-Wesley, Reading (1995).
 
 «Template Method UML» de Giacomo Ritucci - Trabajo propio. Disponible bajo la licencia CC BY-SA 3.0 vía Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Template_Method_UML.svg#/media/File:Template_Method_UML.svg
