@@ -16,4 +16,8 @@ Cuando se quiere dejar que las subclases que se implementan tengan un comportami
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Template_Method_UML.svg/468px-Template_Method_UML.svg.png)
 
+## Referencias
+
+Gamma, Erich, et al. "Design patterns: elements of." (2008).
+
 «Template Method UML» de Giacomo Ritucci - Trabajo propio. Disponible bajo la licencia CC BY-SA 3.0 vía Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Template_Method_UML.svg#/media/File:Template_Method_UML.svg
