@@ -30,6 +30,7 @@ El patrón Iterator permite llenar todas estas expectativas. La idea principal e
 **Participantes:**
 
 Las entidades participantes en el diseño propuesto por el patrón iterador son:
+
 •Iterador (Iterator) define la interfaz para recorrer el agregado de elementos y acceder a ellos, de manera que el cliente no tenga que conocer los detalles y sea capaz de manejarlos de todos modos.
 
 •Iterador Concreto (ConcreteIterator) implementa la interfaz propuesta por el Iterador. Es el que se encarga de mantener la posición actual en el recorrido de la estructura.
