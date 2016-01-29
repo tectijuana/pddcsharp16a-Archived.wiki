@@ -1,1 +1,0 @@
- Patrón Iterator C#
