@@ -11,3 +11,5 @@ Donde:
 *     Visitante Concreto (ConcreteVisitor1/2): Implementa las operaciones del visitante y acumula resultados como estado local.
 *     Elemento (Element): Define una operación “Accept” que toma un visitante como argumento.
 *     Elemento Concreto (ConcreteElementA/B): Implementa la operación “Accept”.
+
+https://liberatucodigo.wordpress.com/2012/08/20/visitor-nunca-mas-if-else-switch/
