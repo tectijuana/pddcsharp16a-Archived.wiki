@@ -9,3 +9,5 @@ El patrón Memento es aplicable cuando:
 · Cuando una interfaz directa para obtener el estado de un objeto exponga detalles de su
 implementación.
 
+![](http://jms32.eresmas.net/web2008/documentos/informatica/documentacion/logica/patrones/memento/imgMeneto01.gif)
+
