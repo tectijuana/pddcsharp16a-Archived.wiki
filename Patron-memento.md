@@ -21,6 +21,7 @@ Conserje
 
 
 Aplicabilidad
+
 El patrón Memento es aplicable cuando:
 · Todo o parte del estado de un objeto debe ser guardado para ser restaurado más tarde.
 · Cuando una interfaz directa para obtener el estado de un objeto exponga detalles de su
