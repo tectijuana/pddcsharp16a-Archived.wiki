@@ -16,3 +16,13 @@ El **patrón Command** resuelve este problema transformando la solicitud en un o
 * las solicitudes deben quedar registradas en un archivo de log;
 * las solicitudes deben estar reagrupadas bajo la forma de una transacción. Una transacción es un conjunto ordenado de solicitudes que actúan sobre el estado de un sistema y que pueden ser anuladas.
 
+La figura 1 ilustra la aplicación del patrón Command al ejemplo mencionado. La clase SolicitudRebaja almacena sus dos parámetros (tasaDescuento y tiempoEnStock) así como la lista de vehículos para los que se ha aplicado el descuento (asociación vehículosRebajados).
+Conviene observar que el conjunto de vehículos referenciados por SolicitudRebaja es un subconjunto del conjunto de vehículos referenciados por Catálogo.
+Durante la llamada al método SolicitudRebaja, la solicitud pasada como parámetro se ejecuta y a continuación se almacena en un orden tal que la última solicitud almacenada se encuentra en la primera posición.
+
+![](http://i.imgur.com/Qw4yhK5.png) 
+
+Figura 1.El patrón Command aplicado a la gestión de los descuentos aplicados a vehículos de ocasión.
+
+
+
