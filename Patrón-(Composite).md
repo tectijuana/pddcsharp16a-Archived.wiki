@@ -88,4 +88,57 @@ El patrón se utiliza en los siguientes casos:
         public abstract bool agregaFilial(Empresa filial);
     }
 }
+
+   public class EmpresaSinFilial : Empresa
+    {
+        public override bool agregaFilial (Empresa Filial)
+        {
+            return false;
+        }
+
+        public override double calculaCostemantenimiento()
+        {
+            return nVehiculos * costeUnitarioVehiculo;
+        }
+    }
+}
+
+    public class EmpresaMadre  : Empresa
+    {
+        protected IList<Empresa> filiales = new List<Empresa>();
+
+        public override bool agregaFilial(Empresa filial)
+        {
+            filiales.Add(filial);
+            return true;
+        }
+
+        public override double calculaCosteMantenimiento()
+        {
+            double coste = 0.0;
+            foreach (Empresa filial in filiales)
+                coste = coste + filial.calculaCostemantenimiento();
+            return coste + nVehiculos * costeUnitarioVehiculo;
+            
+
+        }
+    }
+}
+
+        static void Main(string[] args)
+        {
+            Empresa empresa1 = new EmpresaSinFilial();
+            empresa1.agregaVehiculo();
+            Empresa empresa2 = new EmpresaSinFilial();
+            empresa2.agregaVehiculo();
+            empresa2.agregaVehiculo();
+            Empresa grupo = new EmpresaMadre();
+            grupo.agregaFilial(empresa1);
+            grupo.agregaFilial(empresa2);
+            grupo.agregaVehiculo();
+            Console.WriteLine("Coste de mantenimiento total del grupo: " + grupo.calculaCostemantenimiento());
+        }
+    }
+}
+
 `
