@@ -1,0 +1,1 @@
+_Gracias por atender la solicitud de trabajar en GitHub, se que la filosofia de este portal de herramienta de desarrollo trae su curva de aprendizaje y como todo lo podras asimilar con el breve tiempo y claro mucha practica.___
