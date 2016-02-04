@@ -1,4 +1,4 @@
-#Proxy
+#Patron Proxy
 Descripción
 
 El patrón Proxy tiene como objetivo el diseño de un objeto que sustituye a otro objeto (el sujeto) y que controla el acceso.
