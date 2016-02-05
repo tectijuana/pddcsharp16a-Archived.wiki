@@ -8,7 +8,7 @@ El objetivo del patrón  Abstract Factory  es la creación de objetos agrupados 
 ##Dominios de uso:
  El patrón se utiliza en los dominios siguientes: 
 * Un sistema que utiliza productos necesita ser independiente de la forma en que se crean y agrupan estos productos; 
-* Un sistema está configurado según varias familias de productos que pueden evoluciona
+* Un sistema está configurado según varias familias de productos que pueden evolucionar
 
 ## Ejemplo:
 `
