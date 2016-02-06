@@ -5,4 +5,4 @@
 :1234: 
 **Ejemplo Facade**
 ![alt text][imagen]
-[imagen]:https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjd9LaY-OHKAhVX7mMKHYoYCzkQjRwIBw&url=https%3A%2F%2Fdanielggarcia.wordpress.com%2F2014%2F03%2F03%2Fpatrones-estructurales-ii-patron-facade%2Fcomment-page-1%2F&bvm=bv.113370389,d.cGc&psig=AFQjCNG7cB9H05-QHtV9vOBt7-cCLYGFKQ&ust=1454806866316938
+[imagen]:https://danielggarcia.files.wordpress.com/2014/02/022014_2335_patronesest5.png?w=620
