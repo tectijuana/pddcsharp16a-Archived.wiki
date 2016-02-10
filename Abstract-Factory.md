@@ -10,6 +10,9 @@ El objetivo del patrón  Abstract Factory  es la creación de objetos agrupados 
 * Un sistema que utiliza productos necesita ser independiente de la forma en que se crean y agrupan estos productos; 
 * Un sistema está configurado según varias familias de productos que pueden evolucionar
 
+##Diagrama UML
+![](http://www.dofactory.com/images/diagrams/net/abstract.gif)
+
 ## Ejemplo:
 `
         using System;
