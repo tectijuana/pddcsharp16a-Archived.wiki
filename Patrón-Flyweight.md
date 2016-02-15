@@ -24,6 +24,10 @@ _sirve para eliminar o reducir la redundancia cuando tenemos gran cantidad de ob
 ![Diagrama uml](http://1.bp.blogspot.com/-493cOQ56d18/VEVVedv0OyI/AAAAAAAABnE/IXMa9m-YnKo/s1600/00.jpg)
 
 
+![Flyweight](http://i1205.photobucket.com/albums/bb427/danrockerstar/flyweight.png)
+
+
+![Flywegith3](http://i1205.photobucket.com/albums/bb427/danrockerstar/flyweight2.png)
 
 [Explicacion del patron flyweight](https://www.youtube.com/watch?v=R9KO6sojNTE)
 
