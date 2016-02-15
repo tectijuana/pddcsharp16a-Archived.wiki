@@ -1,10 +1,17 @@
-**Factory Method** define una interfaz para crear objetos, pero deja que sean las subclases quienes decidan qué clases instanciar; permite que una clase delegue en sus subclases la creación de objetos.
+**Factory Method** sirve para crear objetos así como Template Method se utiliza para implementar un algoritmo. Una superclase especifica todos los comportamientos estándares y genéricos y delega los detalles de la creación a las subclases que son suministradas por el cliente.
+Factory Method permite un diseño más personalizable y sólo un poco más complicado. Otros patrones de diseño requieren nuevas clases, mientras que éste sólo requiere una nueva operación.
+Éste patrón es similar al patrón Abstract Factory, pero sin el énfasis en las familias de objetos.
+Los Factory Methods son especificados de manera rutinaria por un framework arquitectónico, y entonces es implementado por el usuario de dicho framework.
 
-El patrón Factory Method permite escribir aplicaciones que son más flexibles respecto de los tipos a utilizar difiriendo la creación de las instancias en el sistema a subclases que pueden ser extendidas a medida que evoluciona el sistema. Permite también encapsular el conocimiento referente a la creación de objetos. Factory Method hace también que el diseño sea más adaptable a cambio de sólo un poco más de complejidad. Se utiliza frecuentemente con Template Method. En la sección de ejemplos de código de este patrón presentaremos una implementación de este caso.
+**Intención del patrón**
 
-Uno de los principales inconvenientes que puede presentar este patrón es que puede requerir crear una nueva clase simplemente para cambiar la clase de Producto.
+    *Definir una interfaz para crear un objeto, pero dejar que las subclases decidan cuál clase instanciar.
+    *Factory Method permite a una clase diferir la instanciación a subclases.
+    *La definición de un constructor "virtual".
+    *Que el operador new sea considerado dañino.
 
-existen diversas variaciones en la implementación de este patrón, los dos principales casos son los que se indican a continuación:
-*  Creador es abstracto y no provee una implementación para el método de creación que declara.
+**Estructura**
+Las clases principales en este patrón son el creador y el producto. El creador necesita crear instancias de productos, pero el tipo concreto de producto no debe ser forzado en las subclases del creador, porque entonces las posibles subclases del creador deben poder especificar subclases del producto para utilizar.
 
-*  Creador es una clase concreta y provee una implementación predeterminada para el método de creación que declara.
+**Ventaja**
+Como ventaja podemos citar la centralización de creación de objetos, todo lo haríamos a través de una sola clase por lo que podríamos definir los mismos métodos y acciones para todos los objetos de una aplicación.
