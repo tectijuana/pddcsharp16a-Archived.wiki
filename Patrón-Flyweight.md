@@ -20,11 +20,6 @@ _sirve para eliminar o reducir la redundancia cuando tenemos gran cantidad de ob
 1.  La aplicación no depende de la identidad de los objetos.
 
 
-**Cada objeto "Flyweight " se divide en dos partes:**
-*  la (extrínseca) parte dependiente del estado.
-*  la parte(intrínseca) independiente del Estado.
-
- Estado intrínseca se almacena (compartido) en el objeto de Flyweight. Estado extrínseca se almacena o se calcula por los objetos del cliente, y se pasa al peso mosca cuando se invocan sus operaciones.
 
 ![Diagrama uml](http://1.bp.blogspot.com/-493cOQ56d18/VEVVedv0OyI/AAAAAAAABnE/IXMa9m-YnKo/s1600/00.jpg)
 
