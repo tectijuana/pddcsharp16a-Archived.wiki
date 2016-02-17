@@ -27,3 +27,20 @@ Es recomendable usar el patrón Visitor cuando:
 
 https://liberatucodigo.wordpress.com/2012/08/20/visitor-nunca-mas-if-else-switch/
 http://dmi.uib.es/~yuhua/APOO07-08/Presentation/visitor.pdf
+Codigo
+
+public class Main {
+ 
+   public static void main(String[] args) {
+ 
+      Usuario c = new Cliente();
+      // Supongamos que nuestro programa recibe un Usuario x.
+      if (c.getTipo().equals("cliente")) {
+         System.out.println("Soy un cliente");
+         System.out.println("descuento: 10%");
+      } else if (c.getTipo().equals("operador")) {
+         System.out.println("Soy un operador");
+         System.out.println("descuento: 30%");
+      }
+   }
+}
