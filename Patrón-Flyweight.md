@@ -10,7 +10,7 @@ _sirve para eliminar o reducir la redundancia cuando tenemos gran cantidad de ob
 
 **Intención:**
 
-1. Reducir el numero de objetos  de muy bajo nivel en un sistema mediante.
+1. Reducir el numero de objetos  de muy bajo nivel en un sistema.
 1. Describir cómo compartir objetos para permitir su uso en granularidades finas sin costo prohibitivo
 
 **Donde utilizar este patron:**
