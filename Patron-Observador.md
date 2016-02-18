@@ -1,4 +1,4 @@
-Patron Observador
+# Patron Observador
 
 El patrón Observer tiene como objetivo construir una dependencia entre un sujeto y los observadores de modo  que cada modificación del sujeto sea notificada a los observadores para que puedan actualizar su estado.
 Dominios de aplicación
@@ -9,6 +9,9 @@ El patrón se utiliza en los casos siguientes:
 ●Un  objeto  quiere  avisar  a  otros  objetos  sin  tener  que  conocer  su  tipo,  es  decir  sin  estar  fuertemente  acoplado a ellos; 
 
 ● No se desea fusionar dos objetos en uno solo.
+
+### Estructura
+![](https://upload.wikimedia.org/wikipedia/commons/9/97/EstructuraPatronObservador.png)
 
 ## Ejemplo
     using System.Collections.Generic;
