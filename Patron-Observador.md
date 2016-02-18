@@ -88,10 +88,9 @@ El patrón se utiliza en los casos siguientes:
     this.redibuja();
     }
 
- public void redibuja(){ 
-  
-  Console.WriteLine(texto);
-  }
+    public void redibuja(){ 
+    Console.WriteLine(texto);
+    }
 
 }`
 
