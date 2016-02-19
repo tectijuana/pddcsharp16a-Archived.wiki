@@ -70,4 +70,4 @@ Un diseño que utiliza Decorator a menudo resulta en sistemas compuestos por gra
 Los objetos sólo se diferencian en la manera en que están interconectados. Esto puede resultar difícil de aprender y depurar.
 
 Example:
-![](/home/marco/Downloads)
+![](http://www.dotnet-tricks.com/Content/images/designpatterns/decorator1.png)
