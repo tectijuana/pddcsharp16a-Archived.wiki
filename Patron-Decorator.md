@@ -68,6 +68,7 @@ Un decorador y su componente no son idénticos. Un decorador actúa como una caj
 Un diseño que utiliza Decorator a menudo resulta en sistemas compuestos por gran cantidad de pequeños objetos parecidos. 
 
 Los objetos sólo se diferencian en la manera en que están interconectados. Esto puede resultar difícil de aprender y depurar.
-
 Example:
+
+
 ![](http://www.dotnet-tricks.com/Content/images/designpatterns/decorator1.png)
