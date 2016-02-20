@@ -8,15 +8,7 @@ Para  gestionar  esta  anulación,  una  primera  solución  consiste  en  indic
 
 El **patrón Command** resuelve este problema transformando la solicitud en un objeto cuyos atributos van a contener los parámetros así como el conjunto de objetos sobre los que la solicitud va a ser aplicada. Esto hace posible anular o restablecer una solicitud de rebaja.
 
-### **El patrón se utiliza en los casos siguientes:**
-
-* Un objeto debe configurarse para realizar un procesamiento concreto. En el caso del patrón Command, es el solicitante el que se configura mediante una solicitud que contiene la descripción de un procesamiento a realizar sobre uno o varios receptores;
-* Las  solicitudes  deben  encolarse  y  poder  ejecutarse  en  un  momento  cualquiera,  eventualmente  varias veces;
-* Las solicitudes pueden ser anuladas;
-* Las solicitudes deben quedar registradas en un archivo de log;
-* Las solicitudes deben estar reagrupadas bajo la forma de una transacción. Una transacción es un conjunto ordenado de solicitudes que actúan sobre el estado de un sistema y que pueden ser anuladas.
-
-La figura 1 ilustra la aplicación del patrón Command al ejemplo mencionado. La clase SolicitudRebaja almacena sus dos parámetros (tasaDescuento y tiempoEnStock) así como la lista de vehículos para los que se ha aplicado el descuento (asociación vehículosRebajados).
+La **figura 1** ilustra la aplicación del patrón Command al ejemplo mencionado. La clase SolicitudRebaja almacena sus dos parámetros (tasaDescuento y tiempoEnStock) así como la lista de vehículos para los que se ha aplicado el descuento (asociación vehículosRebajados).
 Conviene observar que el conjunto de vehículos referenciados por SolicitudRebaja es un subconjunto del conjunto de vehículos referenciados por Catálogo.
 Durante la llamada al método SolicitudRebaja, la solicitud pasada como parámetro se ejecuta y a continuación se almacena en un orden tal que la última solicitud almacenada se encuentra en la primera posición.
 
@@ -25,4 +17,11 @@ Durante la llamada al método SolicitudRebaja, la solicitud pasada como parámet
 Figura 1.El patrón Command aplicado a la gestión de los descuentos aplicados a vehículos de ocasión.
 
 
+### **El patrón se utiliza en los casos siguientes:**
+
+* Un objeto debe configurarse para realizar un procesamiento concreto. En el caso del patrón Command, es el solicitante el que se configura mediante una solicitud que contiene la descripción de un procesamiento a realizar sobre uno o varios receptores;
+* Las  solicitudes  deben  encolarse  y  poder  ejecutarse  en  un  momento  cualquiera,  eventualmente  varias veces;
+* Las solicitudes pueden ser anuladas;
+* Las solicitudes deben quedar registradas en un archivo de log;
+* Las solicitudes deben estar reagrupadas bajo la forma de una transacción. Una transacción es un conjunto ordenado de solicitudes que actúan sobre el estado de un sistema y que pueden ser anuladas.
 
