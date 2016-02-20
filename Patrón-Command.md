@@ -1,4 +1,4 @@
-# El patrón Command tiene como objetivo transformar una solicitud en un objeto, facilitando operaciones tales 
+#### El patrón Command tiene como objetivo transformar una solicitud en un objeto, facilitando operaciones tales 
 como la anulación, el encolamiento de solicitudes y su seguimiento.
 
 ### **Ejemplo**
