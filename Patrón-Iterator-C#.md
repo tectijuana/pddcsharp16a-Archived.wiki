@@ -15,13 +15,13 @@ Proporcionar una forma coherente de acceder secuencialmente a los elementos de u
 
 **Funcionalidad:**
 
-•Obtener una referencia al elemento actual de la colección.
+1. Obtener una referencia al elemento actual de la colección.
 
-•Obtener una referencia al siguiente elemento de la colección (el situado a continuación del elemento actual).
+2. Obtener una referencia al siguiente elemento de la colección (el situado a continuación del elemento actual).
 
-•Obtener información sobre si existen más elementos después del actual.
+3. Obtener información sobre si existen más elementos después del actual.
 
-•Reiniciar la colección para que el iterador apunte nuevamente al primer elemento de la colección.
+4. Reiniciar la colección para que el iterador apunte nuevamente al primer elemento de la colección.
 
 
 **Motivación:**
