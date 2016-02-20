@@ -21,9 +21,9 @@
 [link text itself]:https://msdn.microsoft.com/es-es/library/bb972240.aspx
 
 
-##Patrón Decorator:
+##Patrón Decorator(Estructural):
 
-#Clasificación del patrón: estructural.
+
 
 **Intención**: extender la funcionalidad de un objeto en forma dinámica,  proporcionando una alternativa flexible a la creación de subclases.
 
