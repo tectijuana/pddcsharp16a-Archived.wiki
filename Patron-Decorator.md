@@ -5,7 +5,7 @@
 ##¿Qué es un Patrón de Diseño?
 “Los patrones de diseño son el esqueleto de las soluciones a problemas comunes en el desarrollo de software.”
 
-##Ecisten varios patrones de diseño popularmente conocidos, los cuales se clasifican como se muestra a continuación:
+#Existen varios patrones de diseño popularmente conocidos, los cuales se clasifican como se muestra a continuación:
 
 •	Patrones Creacionales: Inicialización y configuración de objetos.
 
