@@ -15,7 +15,7 @@ El motor de búsqueda consiste por tanto en evaluar la expresión para cada desc
 # Participantes
 Expresión es una clase abstracta que representa cualquier tipo de expresión, es decir cualquier nodo
 del árbol sintáctico
-![](pddcsharp/Interpreter/interpreter.PNG)
+![](https://github.com/tectijuana/pddcsharp/blob/master/Interpreter/interpreter.PNG)
 * **OperadorAbstracto (OperadorBinario)** Es también una clase abstracta. Describe cualquier nodo de
 tipo operador, es decir que posea operandos que son subárboles del árbol sintáctico.
 *  **OperadorConcreto1 y OperadorConcreto2 (OperadorY, OperadorO)** Son implementaciones del
