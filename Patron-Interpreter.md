@@ -4,8 +4,8 @@ lenguaje con el objetivo de evaluar, interpretándolas, expresiones escritas en 
 
 #Aplicaciones
 El  patrón  se  utiliza  para  interpretar  expresiones  representadas  bajo  la  forma  de  árboles  sintácticos.  Se  aplica  principalmente en los siguientes casos:
-* **La gramática de las expresiones es simple
-* **Evaluación no necesita ser rápida. 
+* **La gramática de las expresiones es simple**
+* **Evaluación no necesita ser rápida**
 
 Si la gramática es compleja, es preferible utilizar analizadores sintácticos especializados. Si la evaluación  debe realizarse rápidamente, puede resultar necesario el uso de un compilador. 
 
@@ -14,8 +14,10 @@ El motor de búsqueda consiste por tanto en evaluar la expresión para cada desc
 
 # Participantes
 Expresión es una clase abstracta que representa cualquier tipo de expresión, es decir cualquier nodo
-del árbol sintáctico
+del árbol sintáctico:
+
 ![](https://github.com/tectijuana/pddcsharp/blob/master/Interpreter/interpreter.PNG)
+
 * **OperadorAbstracto (OperadorBinario)** Es también una clase abstracta. Describe cualquier nodo de
 tipo operador, es decir que posea operandos que son subárboles del árbol sintáctico.
 *  **OperadorConcreto1 y OperadorConcreto2 (OperadorY, OperadorO)** Son implementaciones del
