@@ -4,8 +4,8 @@ lenguaje con el objetivo de evaluar, interpretándolas, expresiones escritas en 
 
 #Aplicaciones
 El  patrón  se  utiliza  para  interpretar  expresiones  representadas  bajo  la  forma  de  árboles  sintácticos.  Se  aplica  principalmente en los siguientes casos:
-* **La gramática de las expresiones es simple**
-* **Evaluación no necesita ser rápida**
+* La gramática de las expresiones es simple
+* Evaluación no necesita ser rápida
 
 Si la gramática es compleja, es preferible utilizar analizadores sintácticos especializados. Si la evaluación  debe realizarse rápidamente, puede resultar necesario el uso de un compilador. 
 
