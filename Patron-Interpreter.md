@@ -12,7 +12,7 @@ Si la gramática es compleja, es preferible utilizar analizadores sint�
 # Programa
 El motor de búsqueda consiste por tanto en evaluar la expresión para cada descripción y en reenviar la lista de vehículos para los que la evaluación es verdadera.
 
-# Participantes
+## Participantes
 Expresión es una clase abstracta que representa cualquier tipo de expresión, es decir cualquier nodo
 del árbol sintáctico:
 
