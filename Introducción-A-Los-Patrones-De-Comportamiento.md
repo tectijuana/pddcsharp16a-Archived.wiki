@@ -4,13 +4,13 @@ Los patrones de comportamiento proporcionan soluciones para organizar las iterac
 
 Son un total de 11 patrones:
 
-***Change Of Responsability:**
+1. **Change Of Responsability:**
 Permite establecer la línea que deben llevar los mensajes para que los objetos realicen la tarea indicada.
 
-**Command:**
+2. **Command:**
 Encapsula una operación en un objeto, permitiendo ejecutar dicha operación sin necesidad de conocer el contenido de la misma.
 
-**Interpreter:**
+3. **Interpreter:**
 Dado un lenguaje, define una gramática para dicho lenguaje, así como las herramientas necesarias para interpretarlo.
 
 **Iterator:**
