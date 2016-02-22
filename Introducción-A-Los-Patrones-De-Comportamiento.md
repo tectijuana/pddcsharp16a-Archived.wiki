@@ -6,6 +6,7 @@ Son un total de 11 patrones:
 
 ** Change Of Responsability**
 Permite establecer la línea que deben llevar los mensajes para que los objetos realicen la tarea indicada.
+
 ** Command**
 -Encapsula una operación en un objeto, permitiendo ejecutar dicha operación sin necesidad de conocer el contenido de la misma.
 ** Interpreter**
