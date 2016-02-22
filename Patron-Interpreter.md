@@ -16,8 +16,6 @@ El motor de búsqueda consiste por tanto en evaluar la expresión para cada desc
 Expresión es una clase abstracta que representa cualquier tipo de expresión, es decir cualquier nodo
 del árbol sintáctico
 
-![](https://drive.google.com/file/d/0B-1-pNE8YeonQi1MWG45enpIOHc/view?usp=sharing)
-
 * **OperadorAbstracto (OperadorBinario)** Es también una clase abstracta. Describe cualquier nodo de
 tipo operador, es decir que posea operandos que son subárboles del árbol sintáctico.
 *  **OperadorConcreto1 y OperadorConcreto2 (OperadorY, OperadorO)** Son implementaciones del
