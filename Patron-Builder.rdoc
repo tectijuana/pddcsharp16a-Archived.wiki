@@ -9,7 +9,7 @@ Intención: Abstrae el proceso de creación de un objeto complejo, centralizando
 ventajas 
 
 
-.Reduce el acoplamiento.
+•Reduce el acoplamiento.
 
 • Permite variar la representación interna de estructuras compleja, respetando la interfaz común de la clase Builder.
 
