@@ -1,10 +1,10 @@
 # Patrón Composite
 
-Descripción
+**Descripción**
 
 Ofrece un marco de diseño de una composición de objetos de profundidad variable, que está basado en un árbol.
 
-Ejemplo
+### **Ejemplo**
 
 En nuestro sistema de venta de vehículos, queremos representar las empresas cliente, en especial para conocer el número  de  vehículos  de  los  que  disponen  y  proporcionarles  ofertas  de  mantenimiento  para  su  parque  de vehículos.
 Las empresas que posean filiales solicitan ofertas de mantenimiento que tengan en cuenta el parque de vehículos de sus filiales.
