@@ -13,7 +13,7 @@ Una solución inmediata consiste en procesar de forma diferente las empresas sin
 
 El  patrón  Composite  resuelve  este  problema  unificando  ambos  tipos  de  empresa  y  utilizando  la  composición recursiva. Esta composición recursiva es necesaria puesto que una empresa puede tener filiales que posean ellas mismas  otras  filiales.  Se  trata  de  una  composición  en  árbol  (tomamos  la  hipótesis  de  la  ausencia  de  una  filial común entre dos empresas) tal y como se ilustra en la figura 12.1 donde las empresas madre se sitúan sobre sus filiales.
 
- 
+
 
 
  
@@ -21,17 +21,9 @@ El  patrón  Composite  resuelve  este  problema  unificando  ambos  tipos  de  
 La clase Empresa posee tres métodos públicos de los cuales solo uno es concreto y los otros dos son abstractos. Metodo concreto es agrega vehiculo que no depende de la composición en filiales de la empresa. En cuanto a los otros dos métodos, se implementan en las subclases concretas (agregaFilial solo tiene una implementación vacia en Empresasinfilial y por tanto no se representa en el diagrama de clases).
 
 
-
-
-
-
-
-
-
-
-
-
 Estructura
+
+![](https://upload.wikimedia.org/wikipedia/commons/b/be/Uml_composite.png)
 
 Diagrama de clases
 
