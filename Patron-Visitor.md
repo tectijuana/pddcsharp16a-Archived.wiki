@@ -26,6 +26,7 @@ Es recomendable usar el patrón Visitor cuando:
 * Estructura de objetos con diferentes interfaces y posibilidad de ampliación.
 * Estructura con altas probabilidades de incluir de nuevos métodos.
 
+### Es usado para manejar algoritmos, relaciones y responsabilidades entre objetos.
 Aplicabilidad:
 
 Cuando varias clases de objetos con interfaces diferentes y se desean realizar operaciones que dependen de sus clases concretas. También cuando se necesitan diversas operaciones sobre objetos de una jerarquía y no se desea recargar las clases con estas operaciones.
