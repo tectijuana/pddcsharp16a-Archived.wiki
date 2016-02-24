@@ -1,5 +1,6 @@
 # **Patron Visitor**
 
+
 Construye una operación a realizar en los elementos de un conjunto de objetos. Es posible
 agregar nuevas operaciones sin modificar las clases de estos objetos	
 
@@ -24,6 +25,15 @@ Es recomendable usar el patrón Visitor cuando:
 * Muchas clases poco relacionadas entre sí.
 * Estructura de objetos con diferentes interfaces y posibilidad de ampliación.
 * Estructura con altas probabilidades de incluir de nuevos métodos.
+
+Aplicabilidad:
+
+cuando varias clases de objetos con interfaces diferentes y se desean realizar operaciones que dependen de sus clases concretas. También cuando se necesitan diversas operaciones sobre objetos de una jerarquía y no se desea recargar las clases con estas operaciones.
+
+Es de mucha utilidad cuando las clases de la jerarquía no cambian, pero se añaden con frecuencia operaciones a la estructura.
+
+Si la jerarquía cambia no es aplicable, ya que cada vez que agrega nuevas clases que deben ser visitadas, hay que añadir una operación “visita” abstracta a la clase abstracta del visitante, y debe agregar una aplicación de dicha categoría a cada Visitante concreto que se haya escrito.
+
 
 https://liberatucodigo.wordpress.com/2012/08/20/visitor-nunca-mas-if-else-switch/
 http://dmi.uib.es/~yuhua/APOO07-08/Presentation/visitor.pdf
