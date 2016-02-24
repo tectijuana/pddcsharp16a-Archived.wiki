@@ -7,6 +7,8 @@ A menudo, el patrón builder construye el patrón Composite, un patrón estructu
 Intención: Abstrae el proceso de creación de un objeto complejo, centralizando dicho proceso en un único punto, de tal forma que el mismo proceso de construcción pueda crear representaciones diferentes.
 
 ventajas 
+
+
 .Reduce el acoplamiento.
 • Permite variar la representación interna de estructuras compleja, respetando la interfaz común de la clase Builder.
 • Se independiza el código de construcción de la representación. Las clases concretas que tratan las representaciones internas no forman parte de la interfaz del Builder.
