@@ -36,9 +36,7 @@ Es de mucha utilidad cuando las clases de la jerarquía no cambian, pero se aña
 Si la jerarquía cambia no es aplicable, ya que cada vez que agrega nuevas clases que deben ser visitadas, hay que añadir una operación “visita” abstracta a la clase abstracta del visitante, y debe agregar una aplicación de dicha categoría a cada Visitante concreto que se haya escrito.
 
 
-https://liberatucodigo.wordpress.com/2012/08/20/visitor-nunca-mas-if-else-switch/
-http://dmi.uib.es/~yuhua/APOO07-08/Presentation/visitor.pdf
-Codigo
+## Codigo
 
 using System;
 using System.Collections.Generic;
@@ -168,3 +166,6 @@ namespace DoFactory.GangOfFour.Visitor.Structural
     }
   }
 }
+
+https://liberatucodigo.wordpress.com/2012/08/20/visitor-nunca-mas-if-else-switch/
+http://dmi.uib.es/~yuhua/APOO07-08/Presentation/visitor.pdf
