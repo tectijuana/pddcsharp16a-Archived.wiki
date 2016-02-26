@@ -4,12 +4,13 @@ Pertenece a los  patrones  de  comportamiento  proporcionan  soluciones  para  o
 Las clases y objetos que participan en este modelo son:
 
 Contexto (Cuenta)
-define la interfaz de interés para los clientes
-mantiene una instancia de una subclase ConcreteState que define el estado actual.
+define la interfaz de interés para los clientes mantiene una instancia de una subclase ConcreteState que define el estado actual.
 Estado (Estado)
 define una interfaz para encapsular el comportamiento asociado con un estado particular del contexto.
 Estado de hormigón (RedState, SilverState, GoldState)
 cada subclase implementa un comportamiento asociado con un estado de Contexto
+
+Este código estructural demuestra el patrón de Estado que permite que un objeto se comporta de manera diferente dependiendo de su estado interno. La diferencia de comportamiento se delega a los objetos que representan este estado.
 
 https://ideone.com/JwsiA8
 `
