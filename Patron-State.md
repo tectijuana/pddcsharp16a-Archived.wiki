@@ -12,7 +12,7 @@ Estado de hormigón (RedState, SilverState, GoldState)
 cada subclase implementa un comportamiento asociado con un estado de Contexto
 
 `
-     using System;
+        using System;
  
      namespace DoFactory.GangOfFour.State.Structural
      {
