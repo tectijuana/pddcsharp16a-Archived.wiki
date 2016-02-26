@@ -5,8 +5,10 @@ Las clases y objetos que participan en este modelo son:
 
 Contexto (Cuenta)
 define la interfaz de interés para los clientes mantiene una instancia de una subclase ConcreteState que define el estado actual.
+
 Estado (Estado)
 define una interfaz para encapsular el comportamiento asociado con un estado particular del contexto.
+
 Estado de hormigón (RedState, SilverState, GoldState)
 cada subclase implementa un comportamiento asociado con un estado de Contexto
 
