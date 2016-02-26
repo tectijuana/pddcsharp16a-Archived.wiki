@@ -16,18 +16,10 @@ using System;
  
 namespace DoFactory.GangOfFour.State.Structural
 {
-  /// <summary>
-  /// MainApp startup class for Structural
-  /// State Design Pattern.
-  /// </summary>
   class MainApp
   {
-    /// <summary>
-    /// Entry point into console application.
-    /// </summary>
     static void Main()
     {
-      // Setup context in a state
       Context c = new Context(new ConcreteStateA());
  
       // Issue requests, which toggles state
@@ -42,16 +34,12 @@ namespace DoFactory.GangOfFour.State.Structural
   }
  
   /// <summary>
-  /// The 'State' abstract class
-  /// </summary>
   abstract class State
   {
     public abstract void Handle(Context context);
   }
  
   /// <summary>
-  /// A 'ConcreteState' class
-  /// </summary>
   class ConcreteStateA : State
   {
     public override void Handle(Context context)
@@ -61,8 +49,6 @@ namespace DoFactory.GangOfFour.State.Structural
   }
  
   /// <summary>
-  /// A 'ConcreteState' class
-  /// </summary>
   class ConcreteStateB : State
   {
     public override void Handle(Context context)
@@ -72,8 +58,6 @@ namespace DoFactory.GangOfFour.State.Structural
   }
  
   /// <summary>
-  /// The 'Context' class
-  /// </summary>
   class Context
   {
     private State _state;
