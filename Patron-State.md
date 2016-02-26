@@ -11,6 +11,7 @@ define una interfaz para encapsular el comportamiento asociado con un estado par
 Estado de hormigón (RedState, SilverState, GoldState)
 cada subclase implementa un comportamiento asociado con un estado de Contexto
 
+https://ideone.com/JwsiA8
 `
         using System;
  
