@@ -16,74 +16,74 @@ cada subclase implementa un comportamiento asociado con un estado de Contexto
  
      namespace DoFactory.GangOfFour.State.Structural
      {
-      class MainApp
-  {
-    static void Main()
-    {
-      Context c = new Context(new ConcreteStateA());
+       class MainApp
+       {
+         static void Main()
+          {
+           Context c = new Context(new ConcreteStateA());
  
-      // Issue requests, which toggles state
-      c.Request();
-      c.Request();
-      c.Request();
-      c.Request();
+           // Issue requests, which toggles state
+            c.Request();
+            c.Request();
+            c.Request();
+            c.Request();
  
-      // Wait for user
-      Console.ReadKey();
-    }
-  }
+           // Wait for user
+            Console.ReadKey();
+             }
+            }
  
-  /// <summary>
-  abstract class State
-  {
-    public abstract void Handle(Context context);
-  }
+            /// <summary>
+          abstract class State
+          {
+           public abstract void Handle(Context context);
+           }
  
-  /// <summary>
-  class ConcreteStateA : State
-  {
-    public override void Handle(Context context)
-    {
-      context.State = new ConcreteStateB();
-    }
-  }
+           /// <summary>
+           class ConcreteStateA : State
+            {
+            public override void Handle(Context context)
+             {
+             context.State = new ConcreteStateB();
+             }
+            }
  
-  /// <summary>
-  class ConcreteStateB : State
-  {
-    public override void Handle(Context context)
-    {
-      context.State = new ConcreteStateA();
-    }
-  }
+         /// <summary>
+         class ConcreteStateB : State
+         {
+           public override void Handle(Context context)
+            {
+              context.State = new ConcreteStateA();
+            }
+         }
  
-  /// <summary>
-  class Context
-  {
-    private State _state;
+         /// <summary>
+        class Context
+       {
+         private State _state;
  
-    // Constructor
-    public Context(State state)
-    {
-      this.State = state;
-    }
+         // Constructor
+        public Context(State state)
+        {
+         this.State = state;
+          }
  
-    // Gets or sets the state
-    public State State
-    {
-      get { return _state; }
-      set
-      {
-        _state = value;
-        Console.WriteLine("State: " +
-          _state.GetType().Name);
-      }
-    }
+        // Gets or sets the state
+         public State State
+          {
+           get { return _state; }
+           set
+            {
+              _state = value;
+               Console.WriteLine("State: " +
+                 _state.GetType().Name);
+              }
+             }
  
-    public void Request()
-    {
-      _state.Handle(this);
-    }
-  }
-}
+            public void Request()
+          {
+             _state.Handle(this);
+          }
+          }
+         }
 `
