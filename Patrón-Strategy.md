@@ -1,29 +1,30 @@
-### Patron de diseño Strategy
+### Patrón de diseño Strategy
+El patrón **_strategy_** tiene como objetivo adaptar el comportamiento y los algoritmos de un objeto en función de una necesidad sin cambiar las interacciones de este objeto con los clientes.
 
-> Nombre y clasificación: Strategy.
-Comportamiento (GoF)
+Esta necesidad puede de relieve en base a aspectos tales como la presentación, la eficacia en tiempo de ejecución o en memoria, la elección de algoritmos, la representación interna, etc. Aunque evidentemente no se trata de una necesidad funcional de cara a los clientes del objeto pues las interacciones entre el objeto y sus clientes deben permanecer inmutables. 
 
-> Otros nombres: Policy (Política)
+**Nombre:** Strategy.
 
-> Intención: Estructurar una familia de
+**Clasificación:** Comportamiento (GoF)
+
+**Otros nombres:** Policy (Política)
+
+**Intención:** Estructurar una familia de
 algoritmos de modo que sus clientes puedan
 intercambiarlos en tiempo de ejecución
 
-> Motivación:
+**Aplicabilidad:**
+Se necesitan variantes de un mismo algoritmo
++ Compresión de archivos en múltiples formatos
++ Diferentes mecanismos de autenticación.
 
-> Aplicabilidad:
-> Se necesitan variantes de un mismo algoritmo
-> Compresión de archivos en múltiples formatos
-> Diferentes mecanismos de autenticación.
-
-### Estructura
-
-
-###Participantes
-> IStrategy: declara una interfaz común para todos las
+#### Estructura
+![](https://upload.wikimedia.org/wikipedia/commons/3/32/Strategy_Pattern.jpg)
+#### Participantes
++ **Strategy:** declara una interfaz común para todos las
 variantes de un algoritmo
 
-> StrategyX: implementa una variante del algoritmo
++ **ConcreteStrategyX:** implementa una variante del algoritmo
 
-> StrategyClient: es el responsable de crear y mantener
+- **Context:** es el responsable de crear y mantener
 una referencia a una estrategia concreta
